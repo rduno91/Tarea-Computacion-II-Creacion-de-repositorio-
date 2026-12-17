@@ -1,6 +1,6 @@
 # PRIMER TITULO :D
 
-Aqui podemos observar el inicio del readme, el gran readme, ¿que para que sirve?, por lo visto, una "introducción" o "descripción" de lo que se desea en este intento de repositorio.
+Aqui podemos observar el inicio del README, el gran README, ¿que para que sirve?, por lo visto, una "introducción" o "descripción" de lo que se desea en este intento de repositorio.
 
 ## Idea
 La idea de este repositorio de practica, sera probar las funciones mas basicas de git hub.
