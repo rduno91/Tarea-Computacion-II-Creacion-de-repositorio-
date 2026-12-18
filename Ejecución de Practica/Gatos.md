@@ -21,5 +21,22 @@ Los gatos pueden tener distintas combinaciones y patrones de pelaje, lo que los 
 - Combinación Calicó: Negro, blanco y naranja, en manchas más definidas; también es mayoritariamente común en hembras.
 - Pelaje Colorpoint: Cuerpo más claro con extremidades más oscuras.
 ## Estadisticas de gatos
+Los gatos varian según región y tipo de estudio, pero en una población de referencia (como paises y mercados internacionales) se estiman decenas de miles de millones de gatos domésticos y alta presencia en los hogares.
+
+| Categoría | Indicador | Dato / Cifra | Fuente / Contexto |
+| :--- | :--- | :--- | :--- |
+| **Población** | Estados Unidos (mayor población de gatos) | 76,3M – 94M | Estimaciones internacionales y Humane World |
+| **Población** | China | 53 millones | Compilaciones internacionales |
+| **Población** | Rusia | 22,95 millones | Compilaciones internacionales |
+| **Población** | Brasil | 22,1 millones | Compilaciones internacionales |
+| **Hogares** | Presencia en hogares (EE. UU.) | 32,6 % – 37 % | 43,1M a 49M de hogares |
+| **Biología** | Tamaño de camada | 4 – 6 gatitos | Promedio por parto |
+| **Biología** | Horas de sueño | 12 – 16 horas | Promedio diario |
+| **Biología** | Vocalizaciones | +100 sonidos | Repertorio vocal distinto |
+| **Salud** | Visitas anuales al veterinario | 40 % | Reportes veterinarios |
+| **Salud** | Enfermedad dental | 80 % | A partir de los 3 años de edad |
+| **Salud** | Enfermedad renal | 1 de cada 3 | A lo largo de su vida |
+| **Social** | Motivos de tenencia | 55 % | Compañía, menos soledad y alivio de estrés |
+| **Social** | Impacto emocional | 73 % | Tutores reportan que les aportan alegría |
 
 ## Opinión de los gatos
