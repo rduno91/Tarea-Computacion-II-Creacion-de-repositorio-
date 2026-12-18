@@ -40,3 +40,4 @@ Los gatos varian según región y tipo de estudio, pero en una población de ref
 | **Social** | Impacto emocional | 73 % | Tutores reportan que les aportan alegría |
 
 ## Opinión de los gatos
+Los gatos son criaturas maravillosas, dignas de adoración, siendo criaturas adorables :D
